@@ -4,6 +4,7 @@
  * and open the template in the editor.
  */
 package paquete1;
+
 /**
  *
  * @author reroes
@@ -20,15 +21,22 @@ public class Ejemplo044 {
         // Declarar y generar arreglos en Java
         Scanner entrada = new Scanner(System.in);
         entrada.useLocale(Locale.US);
-        int[] arreglo1= new int[5];
+        int[] arreglo1 = new int[5];
         int suma = 0;
         double promedio;
         String acumulador = "";
         int valor;
-        for(int i = 0; i < arreglo1.length; i++){
+
+        for (int i = 0; i < arreglo1.length; i++) {
             System.out.println("Ingrese un valor por favor:");
             valor = entrada.nextInt();
-            arreglo1[i] = valor;
+
+            // Restricción: entre 18 y 60 inclusive; si no, se asigna 17
+            if (valor >= 18 && valor <= 60) {
+                arreglo1[i] = valor;
+            } else {
+                arreglo1[i] = 17;
+            }
         }
 
         for (int i = 0; i < arreglo1.length; i++) {
